@@ -6,7 +6,7 @@ I’m a Keele University MSc Artificial Intelligence and Data Science graduate (
 
 - **[Self-Reflective RAG](https://github.com/RaiUsama0/self_reflective_RAG#evaluation-results)** · MSc dissertation. I compared three retrieval-augmented generation pipelines to see whether checking claims against sources improved answers. On 200 HotpotQA questions, the measured hallucination rate fell from 29.5% to 19.5% versus the baseline, with higher latency and more model calls.
 - **[Bank Customer Churn](https://github.com/RaiUsama0/bank_churn_rai_usama)** · A PyTorch notebook exploring customer churn with tabular data.
-- **UK E-commerce Analytics** · A PostgreSQL warehouse for online retail transactions, with Python data validation, SQL analysis, and dashboards in Power BI and Streamlit.
+- **[UK E-commerce Analytics](https://github.com/RaiUsama0/UK-Retail)** · A PostgreSQL warehouse for online retail transactions, with Python data validation, SQL analysis, and a Streamlit dashboard.
 
 **Tools I use:** Python, SQL, PostgreSQL, PyTorch, FAISS, Pandas and Git.
 
